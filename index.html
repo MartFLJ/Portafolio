@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Martín López Jamett — Software, cloud and data projects.">
+  <title>Martín López Jamett — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="Martín López Jamett home"><span class="brand-mark">M<span>.</span></span><span class="brand-name">MARTÍN LÓPEZ JAMETT</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work" data-i18n="navWork">Projects</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#stack" data-i18n="navStack">Stack</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">ES <span>/</span> EN</button>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="availability">OPEN TO OPPORTUNITIES</span></div>
+        <p class="overline" data-i18n="hello">HELLO, I'M</p>
+        <h1>Martín<br><span>López Jamett</span><i>.</i></h1>
+        <p class="hero-lead" data-i18n="lead">I build practical digital products at the intersection of software, cloud and data.</p>
+        <p class="hero-sub" data-i18n="sublead">Computer Engineer focused on turning ideas into useful, maintainable solutions.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work"><span data-i18n="seeWork">Explore my work</span><span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="https://github.com/MartFLJ" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>CHILE</span><b></b><span>SOFTWARE · CLOUD · DATA</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract software and data illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orb-core"><span>MLJ</span><small>BUILD / LEARN / SHIP</small></div>
+        <div class="float-card card-code"><span class="mini-label">CURRENT FOCUS</span><strong>Cloud &<br>Databases</strong><span class="code-line"><i></i><i></i><i></i></span></div>
+        <div class="float-card card-data"><span class="mini-label">APPROACH</span><strong>Curiosity<br>→ Execution</strong><span class="tiny-bars"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <div class="crosshair cross-a">+</div><div class="crosshair cross-b">+</div>
+      </div>
+      <div class="scroll-note"><span></span><span data-i18n="scroll">SCROLL TO EXPLORE</span></div>
+    </section>
+
+    <section class="section wrap" id="work">
+      <div class="section-head">
+        <div><p class="overline">01 / <span data-i18n="selected">SELECTED WORK</span></p><h2 data-i18n="projectsTitle">Things I've built<span>.</span></h2></div>
+        <p class="section-note" data-i18n="projectsNote">A curated selection of personal, practical and learning projects.</p>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card featured">
+          <div class="project-visual visual-stats"><div class="window"><div class="window-top"><i></i><i></i><i></i><span>stats-generator</span></div><div class="fake-dashboard"><div class="fake-side"></div><div class="fake-main"><div class="fake-heading"></div><div class="fake-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="fake-row"><i></i><i></i><i></i></div></div></div></div><span class="visual-index">01</span></div>
+          <div class="project-info"><div class="project-top"><span class="project-type" data-i18n="personalTool">PERSONAL TOOL</span><span class="project-year">01</span></div><h3>Stats Generator</h3><p data-i18n="statsDesc">A browser-based tool to create, organize and compare custom statistics, with portable JSON data.</p><div class="tags"><span>JavaScript</span><span>HTML / CSS</span><span>JSON</span></div><a class="project-link" href="https://github.com/MartFLJ/Stats-generator" target="_blank" rel="noreferrer"><span data-i18n="viewRepo">View repository</span> <b>↗</b></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-rutina"><div class="phone-ui"><div class="phone-notch"></div><div class="phone-date">MONDAY · 08:30</div><div class="phone-title">Today's<br>workout<span>.</span></div><div class="phone-progress"><i></i></div><div class="phone-ex"><b>01</b><span>Bench press</span><small>3 × 10</small></div><div class="phone-ex"><b>02</b><span>Seated row</span><small>3 × 12</small></div><div class="phone-ex"><b>03</b><span>Core work</span><small>3 × 15</small></div></div><span class="visual-index">02</span></div>
+          <div class="project-info"><div class="project-top"><span class="project-type" data-i18n="webApp">WEB APPLICATION</span><span class="project-year">02</span></div><h3>Rutina</h3><p data-i18n="rutinaDesc">A workout tracking interface designed around routines, progress and structured training data.</p><div class="tags"><span>JavaScript</span><span>HTML / CSS</span><span>JSON</span></div><a class="project-link" href="https://github.com/MartFLJ/Rutina" target="_blank" rel="noreferrer"><span data-i18n="viewRepo">View repository</span> <b>↗</b></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-exam"><div class="exam-sheet"><div class="exam-kicker">ASSESSMENT BUILDER</div><div class="exam-line wide"></div><div class="exam-line"></div><div class="exam-choice"><b>A</b><i></i></div><div class="exam-choice"><b>B</b><i></i></div><div class="exam-choice active"><b>C</b><i></i></div><div class="exam-choice"><b>D</b><i></i></div></div><span class="visual-index">03</span></div>
+          <div class="project-info"><div class="project-top"><span class="project-type" data-i18n="learningTool">LEARNING TOOL</span><span class="project-year">03</span></div><h3>Exam-Gen</h3><p data-i18n="examDesc">An exam-generation project exploring structured questions, reusable content and data exchange.</p><div class="tags"><span>JavaScript</span><span>JSON</span></div><a class="project-link" href="https://github.com/MartFLJ/Exam-Gen" target="_blank" rel="noreferrer"><span data-i18n="viewRepo">View repository</span> <b>↗</b></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-python"><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i><span>python-labs.py</span></div><div class="terminal-body"><p><em>01</em> <b>def</b> <strong>solve_problem</strong>():</p><p><em>02</em> &nbsp;&nbsp;data = <i>load_data</i>()</p><p><em>03</em> &nbsp;&nbsp;<b>return</b> analyze(data)</p><p class="terminal-cursor">▌</p></div></div><span class="visual-index">04</span></div>
+          <div class="project-info"><div class="project-top"><span class="project-type" data-i18n="coursework">COURSEWORK</span><span class="project-year">04</span></div><h3>Generation Python Labs</h3><p data-i18n="pythonDesc">Python exercises and labs developed during an intensive technology training program.</p><div class="tags"><span>Python</span><span>Problem solving</span></div><a class="project-link" href="https://github.com/MartFLJ/Generation-PythonLabs" target="_blank" rel="noreferrer"><span data-i18n="viewRepo">View repository</span> <b>↗</b></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-ml"><div class="notebook"><div class="notebook-tab">notebook.ipynb</div><div class="nb-cell"><span>In [1]:</span><div>import pandas as pd<br>import matplotlib.pyplot as plt</div></div><div class="nb-cell output"><span>Out [1]:</span><div class="plot"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="visual-index">05</span></div>
+          <div class="project-info"><div class="project-top"><span class="project-type" data-i18n="exploration">DATA EXPLORATION</span><span class="project-year">05</span></div><h3>Notebook ML</h3><p data-i18n="mlDesc">A notebook-based project for exploring machine learning concepts and data workflows.</p><div class="tags"><span>Python</span><span>Jupyter</span><span>Data</span></div><a class="project-link" href="https://github.com/MartFLJ/Notebook_ML" target="_blank" rel="noreferrer"><span data-i18n="viewRepo">View repository</span> <b>↗</b></a></div>
+        </article>
+      </div>
+      <div class="all-projects"><span data-i18n="moreOnGithub">More experiments and code on GitHub.</span><a href="https://github.com/MartFLJ?tab=repositories" target="_blank" rel="noreferrer">github.com/MartFLJ <b>↗</b></a></div>
+    </section>
+
+    <section class="section about-section" id="about"><div class="wrap about-layout">
+      <div><p class="overline">02 / <span data-i18n="aboutLabel">A LITTLE ABOUT ME</span></p><h2 data-i18n="aboutTitle">Curious by nature.<br><span>Builder by choice.</span></h2></div>
+      <div class="about-copy"><p data-i18n="aboutText">I'm a Computer Engineer from Chile interested in building useful software and understanding the systems behind it. My work and learning journey span application development, databases, cloud platforms and data.</p><p data-i18n="aboutText2">I enjoy learning by building: taking an idea, breaking it into manageable problems and turning it into something people can actually use.</p><div class="about-facts"><div><strong>01</strong><span data-i18n="factOne">Software development</span></div><div><strong>02</strong><span data-i18n="factTwo">Cloud infrastructure</span></div><div><strong>03</strong><span data-i18n="factThree">Data & databases</span></div></div></div>
+    </div></section>
+
+    <section class="section wrap" id="stack">
+      <div class="section-head"><div><p class="overline">03 / <span data-i18n="toolkit">TOOLKIT</span></p><h2 data-i18n="stackTitle">Tools I work with<span>.</span></h2></div><p class="section-note" data-i18n="stackNote">A growing toolkit across development, infrastructure and analytics.</p></div>
+      <div class="stack-grid">
+        <div class="stack-group"><span class="stack-num">01</span><h3 data-i18n="stackDev">Development</h3><div class="stack-items"><span>Python</span><span>JavaScript</span><span>HTML / CSS</span><span>REST APIs</span><span>Git</span></div></div>
+        <div class="stack-group"><span class="stack-num">02</span><h3 data-i18n="stackData">Data & databases</h3><div class="stack-items"><span>PostgreSQL</span><span>SQL</span><span>Power BI</span><span>Qlik</span></div></div>
+        <div class="stack-group"><span class="stack-num">03</span><h3 data-i18n="stackCloud">Cloud & platforms</h3><div class="stack-items"><span>AWS</span><span>Google Cloud</span><span>Linux</span><span>Shopify / Liquid</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="wrap contact-inner"><p class="overline">04 / <span data-i18n="nextStep">WHAT'S NEXT?</span></p><h2 data-i18n="contactTitle">Have a project<br>in mind<span>?</span></h2><p data-i18n="contactText">I'm always interested in connecting with people building thoughtful things.</p><div class="contact-actions"><a class="button primary" href="https://github.com/MartFLJ" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a class="button secondary" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div></div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">M<span>.</span></span></a><span>© <span id="year"></span> MARTÍN LÓPEZ JAMETT</span><span data-i18n="footerNote">DESIGNED & BUILT WITH CURIOSITY.</span><a href="#home" class="back-top" data-i18n="backTop">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
